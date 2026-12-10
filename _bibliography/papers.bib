@@ -1,5 +1,41 @@
 ---
 ---
+@ARTICLE{Beane2026,
+       author = {{Beane}, A. and {Smith}, M. C.},
+        title = "{vortrace: Fast and Exact Projections through Voronoi Meshes}",
+      journal = {arXiv},
+     keywords = {Instrumentation and Methods for Astrophysics, Cosmology and Nongalactic Astrophysics, Astrophysics of Galaxies},
+         year = 2026,
+        month = dec,
+          eid = {arXiv:2612.14110},
+        pages = {2612.14110},
+archivePrefix = {arXiv},
+       eprint = {2612.14110},
+ primaryClass = {astro-ph.IM},
+      abbr = {arXiv},
+      abstract = {It is common to use a Voronoi mesh to represent a continuous distribution, for example in astrophysical fluid simulations. This approach has several attractive properties, such as the ability for the mesh to smoothly adapt its resolution and for the mesh to move with the fluid's bulk velocity. However, compared to a structured, regular mesh, Voronoi meshes are a more complicated data structure to represent and manipulate, integrating through them is more cumbersome, and an explicit mesh construction is computationally and memory intensive. vortrace is a Python package for performing fast and exact integrals through Voronoi meshes. It makes the minimum number of nearest neighbor searches possible and does not perform a costly mesh construction. Its intended use case is for post-processing simulation output from codes that use Voronoi mesh representations, such as the magnetohydrodynamics code AREPO. Other codes which use or support Voronoi mesh representations include TESS, FVMHD3D, SHADOWFAX, ChaNGa, and CMACIONIZE. Compared to codes which make projections by first explicitly constructing the mesh, vortrace is between 6 and 12 times faster and uses between 5 and 18 times less memory.},
+      html={https://scixplorer.org/abs/2026arXiv261214110B/abstract},
+      doi={10.48550/arXiv.2612.14110}
+}
+
+@ARTICLE{KurinchiVendhan2026,
+       author = {{Kurinchi-Vendhan}, S. and {Pillepich}, A. and {Nelson}, D. and {Smith}, M. C. and {Jacob}, K. and {Glover}, S.~C.~O. and {Klessen}, R. and {Di Matteo}, T.},
+        title = "{On growing massive black holes in VESTRAL: insights from high-z galaxy formation simulations with a resolved interstellar medium}",
+      journal = {arXiv},
+     keywords = {Astrophysics of Galaxies},
+         year = 2026,
+        month = dec,
+          eid = {arXiv:2612.14071},
+        pages = {2612.14071},
+archivePrefix = {arXiv},
+       eprint = {2612.14071},
+ primaryClass = {astro-ph.GA},
+      abbr = {arXiv},
+      abstract = {The existence of rapidly growing supermassive black holes (SMBHs) in the early Universe challenges our understanding of black hole accretion and its interplay with the galactic environment. We present new results from the VESTRAL suite of zoom-in cosmological simulations evolved to z~5.5, featuring a multiphase interstellar medium (ISM) down to 10 K, star-by-star stellar evolution and feedback, and intermediate mass black holes seeded at ~1000 solar masses without repositioning nor prescriptions for dynamical friction. When adopting a Bondi-Hoyle-Lyttleton gas accretion model evolved self-consistently, the growth of SMBHs at early times is limited in VESTRAL: most black holes remain close to their initial seed mass. Using the resolved gaseous and stellar environments of these simulations as a framework, we test alternative seeding, positioning, and accretion models in post-processing to gain insight into the physical conditions required for rapid SMBH growth. By construction, these models neglect mergers and the evolving effects of SMBH accretion and feedback on the gas supply, and are therefore exploratory. Increasing seed masses, repositioning black holes to galaxy centers, or neglecting relative gas velocities enhances growth in only a small subset of cases. In contrast, torque-driven, accretion disk, and stellar-disruption models "beyond" Bondi would allow black holes to reach M_BH ~ 10^7 Msun within the first billion years in galaxies with M* ~ 10^5 - 10^9 Msun, with super-Eddington episodes shortly after seeding, but the outcomes depend strongly on the adopted parameters. These pathways for early black hole growth can inform future implementations of SMBH accretion in simulations.},
+      html={https://scixplorer.org/abs/2026arXiv261214071K/abstract},
+      doi={10.48550/arXiv.2612.14071}
+}
+
 @ARTICLE{Anirudh2026,
        author = {{Anirudh}, R. and {Pillepich}, A. and {Nelson}, D. and {Smith}, M. C. and {Saha}, B. and {Kapahtia}, A. and {Rohr}, E. and {de Graaff}, A. and {Klessen}, R.~S.},
         title = "{Early disc galaxies with episodic and efficient star formation at z>5.5 in the VESTRAL simulations}",
@@ -13,7 +49,9 @@ archivePrefix = {arXiv},
        eprint = {2612.11909},
  primaryClass = {astro-ph.GA},
       abbr = {arXiv},
-      abstract = {We present results from VESTRAL, a new suite of cosmological hydrodynamical zoom-in simulations of galaxies in the first billion years with stellar masses M* = 10^5-9 Msun. The simulations model the physics of star formation with individual stars, stellar feedback, the multiphase interstellar medium, and massive black holes. Here, we showcase the emergence of galactic discs as early as z~10. We find that rotationally-supported gaseous discs do form but are relatively infrequent and typically transient, with lifetimes of less than 30 Myr. Occasionally, for more massive galaxies, gas discs are long-lived, lasting for hundreds of Myr at z=5.5-12.5 and sustaining high disc-to-total mass ratios of D/T>0.75. However, the stellar components are rarely as discy, and typically have D/T<0.25 across cosmic time. Gas discs appear only when stars dominate the gravitational potential, i.e., when the galaxy stellar mass is >~ a few 10^6 Msun, the baryon fraction is >~0.7, and the stellar-to-baryon mass fraction is >~0.8. These discy periods are temporally correlated with gas inflows, leading to an increase in the gas fraction and, in turn, intense starbursts. The gas discs are often subsequently disrupted by clustered supernova feedback, which can temporarily quench the galaxy. Despite being infrequent, ~40 per cent of the total stellar mass forms on average during discy periods, at star formation efficiencies of <1 to 100 per cent. Young stars are thus born in discy orbits, but drift with time, causing stellar morphologies to be less discy. Overall, our simulation results suggest the emergence of gaseous discs and complex stellar morphologies at remarkably early times in low-mass galaxies.}
+      abstract = {We present results from VESTRAL, a new suite of cosmological hydrodynamical zoom-in simulations of galaxies in the first billion years with stellar masses M* = 10^5-9 Msun. The simulations model the physics of star formation with individual stars, stellar feedback, the multiphase interstellar medium, and massive black holes. Here, we showcase the emergence of galactic discs as early as z~10. We find that rotationally-supported gaseous discs do form but are relatively infrequent and typically transient, with lifetimes of less than 30 Myr. Occasionally, for more massive galaxies, gas discs are long-lived, lasting for hundreds of Myr at z=5.5-12.5 and sustaining high disc-to-total mass ratios of D/T>0.75. However, the stellar components are rarely as discy, and typically have D/T<0.25 across cosmic time. Gas discs appear only when stars dominate the gravitational potential, i.e., when the galaxy stellar mass is >~ a few 10^6 Msun, the baryon fraction is >~0.7, and the stellar-to-baryon mass fraction is >~0.8. These discy periods are temporally correlated with gas inflows, leading to an increase in the gas fraction and, in turn, intense starbursts. The gas discs are often subsequently disrupted by clustered supernova feedback, which can temporarily quench the galaxy. Despite being infrequent, ~40 per cent of the total stellar mass forms on average during discy periods, at star formation efficiencies of <1 to 100 per cent. Young stars are thus born in discy orbits, but drift with time, causing stellar morphologies to be less discy. Overall, our simulation results suggest the emergence of gaseous discs and complex stellar morphologies at remarkably early times in low-mass galaxies.},
+      html={https://scixplorer.org/abs/2026arXiv261211909A/abstract},
+      doi={10.48550/arXiv.2612.11909}
 }
 
 @ARTICLE{Smith2026b,
